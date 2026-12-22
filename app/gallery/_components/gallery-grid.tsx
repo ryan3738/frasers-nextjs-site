@@ -4,7 +4,7 @@ import { blurDataURL } from '@/components/blur-data-url';
 import { cn } from '@/lib/utils';
 
 interface GridProps {
-  images: GalleryGridQuery['galleryGrid']['images'];
+  images?: GalleryGridQuery['galleryGrid']['images'];
   className?: string;
   imageFields?: Array<{ src?: string; alt?: string } | undefined>;
 }
